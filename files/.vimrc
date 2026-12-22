@@ -57,5 +57,5 @@ set noerrorbells
 set novisualbell
 
 " colorscheme
-set backgroud=dark
+set background=dark
 colorscheme catppuccin
