@@ -3,7 +3,7 @@
 # history options
 HISTFILE=~/.zsh_history
 HISTSIZE=666
-SAVEHIST=66666
+SAVEHIST=6666
 setopt APPEND_HISTORY
 setopt SHARE_HISTORY
 setopt HIST_IGNORE_SPACE
